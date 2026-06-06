@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Fariha 👋
 
-<!--
-**Fariha-Simin/Fariha-Simin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- 🎓 3rd Year B.Tech AIML Student
+- 🤖 AIML Student | Building Machine Learning & Deep Learning Projects | Working toward AI Engineering roles
+- 📚 Currently learning Python, Machine Learning, DSA, SQL, and Git
+- 🚀 Working towards AI/ML internships and a strong AI engineering portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+- Titanic Survival Prediction
+- CNN Architecture Comparison on CIFAR-10
+
+## Current Learning Goals
+
+- Data Structures & Algorithms
+- SQL
+- Machine Learning Implementation
+- Deep Learning
+- Communication Skills
+
+## Connect With Me
+
+- LinkedIn: www.linkedin.com/in/fariha-simin-940576346
